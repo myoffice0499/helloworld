@@ -22,6 +22,7 @@ public class StudentController {
 	
 	@PostMapping("/student")
 	public Student saveStudent(@RequestBody Student student) {
+		System.out.println("Changes V1");
 		return studentService.saveStudent(student);
 	}
 	
